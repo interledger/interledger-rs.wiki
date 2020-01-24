@@ -18,15 +18,13 @@ Known-issues, complicated structure, etc:
   * [ ] Decide whether to keep interledger_service::{IncomingService,OutgoingService} or switch to tower (#434)
   * [ ] Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
   * [ ] Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
-* [ ] Do stocktaking of TODOs in the codebase
-
-## Protocols
 * [ ] Stabilize protocol implementations
   * [ ] SPSP
   * [ ] STREAM
   * [ ] CCP
   * [ ] BTP
   * other?
+* [ ] Do stocktaking of TODOs in the codebase
 
 # Ordering
 
