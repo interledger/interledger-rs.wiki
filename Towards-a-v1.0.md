@@ -15,6 +15,7 @@ Items that should be discussed whether we should do right now.
   - Stabilize Protocols
     - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467)
     - BTP [#363](https://github.com/interledger-rs/interledger-rs/issues/363)
+    - Improve error handlings [#354](https://github.com/interledger-rs/interledger-rs/issues/354)
 - Documents
   - per-argument docs
   - Decide the methodology of providing docs (rust-doc, website, or both)
