@@ -21,6 +21,8 @@ Items that should be discussed whether we should do right now.
     - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467) [#315](https://github.com/interledger-rs/interledger-rs/issues/315) [#154](https://github.com/interledger-rs/interledger-rs/issues/154)
     - BTP [#363](https://github.com/interledger-rs/interledger-rs/issues/363)
     - CCP [#322](https://github.com/interledger-rs/interledger-rs/issues/322)
+- GUI
+  - Node management GUI
 - Documents
   - per-argument docs
   - Decide the methodology of providing docs (rust-doc, website, or both)
