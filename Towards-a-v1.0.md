@@ -55,10 +55,13 @@ Known-issues, structure that might need to be refactored, etc:
 # Ordering
 TBD, considering the dependency.
 
-- Do stocktaking of TODOs in the codebase
-- Refactor the crate hierarchy
-- Feature 0.3
-- HTTP APIs
+- Make the list exhaustive
+  - Do stocktaking of TODOs in the codebase
+  - Discuss what needs to be done
+- Decide the order
+  - Refactor the crate hierarchy
+  - Feature 0.3
+  - etc
 
 # Board
 https://github.com/interledger-rs/interledger-rs/projects/4
