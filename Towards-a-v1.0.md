@@ -15,6 +15,7 @@ Items that should be discussed whether we should do right now.
   - Horizontally scalable node [#297](https://github.com/interledger-rs/interledger-rs/issues/297)
   - Exchange rate problem [#256](https://github.com/interledger-rs/interledger-rs/issues/256) [#273](https://github.com/interledger-rs/interledger-rs/issues/273)
   - Support OPay
+  - Crash recovery [#176](https://github.com/interledger-rs/interledger-rs/issues/176)
   - Stabilize Protocols
     - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467) [#315](https://github.com/interledger-rs/interledger-rs/issues/315)
     - BTP [#363](https://github.com/interledger-rs/interledger-rs/issues/363)
