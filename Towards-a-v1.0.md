@@ -32,6 +32,7 @@ API, configs, etc that the actual end-users would face to:
 * [ ] Stable support for 1+ databases / stores
 * [ ] More documentation (maybe #240 or #378)
   * [ ] Document all the public items in the codebase
+  * [ ] Document for DockerHub [#424](https://github.com/interledger-rs/interledger-rs/issues/424)
 * [ ] Ensure the interoperability with the other connectors (JS/Java).
 
 ## Codebase
