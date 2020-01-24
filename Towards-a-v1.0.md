@@ -10,7 +10,7 @@ Items that should be discussed whether we should do right now.
   - [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
 
 # Tasks
-The following should be items that we agree with.
+The following should be items that we have agreed with (What we'll do).
 
 ## User-facing Matters
 API, configs, etc that the actual end-users would face to:
