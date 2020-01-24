@@ -11,11 +11,13 @@ API, configs, etc that the actual end-users would face to:
 *  [ ] Stabilize log format and ensure we have enough
 *  [ ] Stable support for 1+ databases / stores
 *  [ ] More documentation (maybe #240 or #378)
+  * [ ] Document all the public items in the codebase
 
 ## Codebase
 Known-issues, complicated structure, etc:
 
 * [ ] Refactoring
+  * [ ] Refactor the crate hierarchy
   * [ ] Switch to futures 0.3 and async / await (#142, #85)
   * [ ] Decide whether to keep interledger_service::{IncomingService,OutgoingService} or switch to tower (#434)
   * [ ] Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
