@@ -3,19 +3,22 @@ Originally from [#557](https://github.com/interledger-rs/interledger-rs/issues/5
 # Possible Tasks
 Items that should be discussed whether we should do right now.
 
-- per-argument docs
-- change some `pub` items to `pub(crate)`
-- HTTP APIs
-  - [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
-  - [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
+- Codebase
+  - Relax our traits #590
+  - change some `pub` items to `pub(crate)`
+  - HTTP APIs
+    - [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
+    - [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
+  - Decide whether to keep interledger_service::{IncomingService,OutgoingService} or switch to tower (#434)
+  - Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
+  - Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
+  - Enforce minimum exchange rates
 - Documents
+  - per-argument docs
   - Decide the methodology of providing docs (rust-doc, website, or both)
   - Document balances and how to configure settlement parameters [#593](https://github.com/interledger-rs/interledger-rs/issues/593)
-- Decide whether to keep interledger_service::{IncomingService,OutgoingService} or switch to tower (#434)
-- Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
-- Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
-- Enforce minimum exchange rates
-- Performance tests [#549](https://github.com/interledger-rs/interledger-rs/issues/549)
+- Tests
+  - Performance tests [#549](https://github.com/interledger-rs/interledger-rs/issues/549)
 
 # Tasks
 The following should be items that we have agreed with (What we'll do).
