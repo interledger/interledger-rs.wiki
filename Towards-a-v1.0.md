@@ -21,6 +21,7 @@ API, configs, etc that the actual end-users would face to:
 * [ ] Stable support for 1+ databases / stores
 * [ ] More documentation (maybe #240 or #378)
   * [ ] Document all the public items in the codebase
+* [ ] Ensure the interoperability with the other connectors (JS/Java).
 
 ## Codebase
 Known-issues, structure that might need to be refactored, etc:
