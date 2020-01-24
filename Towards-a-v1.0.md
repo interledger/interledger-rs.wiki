@@ -57,8 +57,8 @@ TBD, considering the dependency.
 
 - Make the list exhaustive
   - Do stocktaking of TODOs in the codebase
-  - Discuss what needs to be done
   - Check all the issues
+- Discuss what needs to be done
 - Decide the order
   - Refactor the crate hierarchy
   - Feature 0.3
