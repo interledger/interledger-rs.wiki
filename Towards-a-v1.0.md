@@ -8,7 +8,9 @@ Items that should be discussed whether we should do right now.
 - HTTP APIs
   - [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
   - [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
-- Decide the methodology of providing docs (rust-doc, website, or both)
+- Documents
+  - Decide the methodology of providing docs (rust-doc, website, or both)
+  - Document balances and how to configure settlement parameters [#593](https://github.com/interledger-rs/interledger-rs/issues/593)
 - Decide whether to keep interledger_service::{IncomingService,OutgoingService} or switch to tower (#434)
 - Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
 - Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
