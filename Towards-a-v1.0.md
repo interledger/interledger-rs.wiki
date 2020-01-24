@@ -11,12 +11,12 @@ Items that should be discussed whether we should do right now.
   - Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
   - Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
   - Enforce minimum exchange rates
+  - Stabilize Protocols
+    - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467)
 - Documents
   - per-argument docs
   - Decide the methodology of providing docs (rust-doc, website, or both)
   - Document balances and how to configure settlement parameters [#593](https://github.com/interledger-rs/interledger-rs/issues/593)
-  - Stabilize Protocols
-    - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467)
 - Tests
   - Performance tests [#549](https://github.com/interledger-rs/interledger-rs/issues/549)
 
