@@ -44,6 +44,7 @@ Known-issues, structure that might need to be refactored, etc:
 * [ ] Do stocktaking of TODOs in the codebase
 
 # Ordering
+TBD, considering the dependency.
 
 # Board
 https://github.com/interledger-rs/interledger-rs/projects/4
