@@ -4,15 +4,15 @@ Originally from [#557](https://github.com/interledger-rs/interledger-rs/issues/5
 
 ## User-facing Matters
 API, configs, etc that the actual end-users would face to:
-*  [ ] Stabilize HTTP API
+* [ ] Stabilize HTTP API
   * [ ] Check whether we have enough
   * [ ] [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
   * [ ] [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
-*  [ ] Stabilize config options
-*  [ ] Thorough testing to ensure no major bugs or performance issues
-*  [ ] Stabilize log format and ensure we have enough
-*  [ ] Stable support for 1+ databases / stores
-*  [ ] More documentation (maybe #240 or #378)
+* [ ] Stabilize config options
+* [ ] Thorough testing to ensure no major bugs or performance issues
+* [ ] Stabilize log format and ensure we have enough
+* [ ] Stable support for 1+ databases / stores
+* [ ] More documentation (maybe #240 or #378)
   * [ ] Document all the public items in the codebase
 
 ## Codebase
