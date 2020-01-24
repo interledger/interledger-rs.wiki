@@ -13,7 +13,7 @@ Items that should be discussed whether we should do right now.
 - Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
 - Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
 - Enforce minimum exchange rates
-- Performance tests
+- Performance tests [#549](https://github.com/interledger-rs/interledger-rs/issues/549)
 
 # Tasks
 The following should be items that we have agreed with (What we'll do).
@@ -23,7 +23,7 @@ API, configs, etc that the actual end-users would face to:
 * [ ] Stabilize HTTP API
 * [ ] Stabilize config options
 * [ ] Thorough testing to ensure no major bugs or performance issues
-* [ ] Stabilize log format and ensure we have enough
+* [ ] Stabilize log format and ensure we have enough [#522](https://github.com/interledger-rs/interledger-rs/issues/522)
 * [ ] Stable support for 1+ databases / stores
 * [ ] More documentation (maybe #240 or #378)
   * [ ] Document all the public items in the codebase
