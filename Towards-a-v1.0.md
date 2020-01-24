@@ -1,7 +1,7 @@
 # Tasks
 
 ## User-facing Matters
-API, configs, etc that the actual end-users would operate with:
+API, configs, etc that the actual end-users would face to:
 *  [ ] Stabilize HTTP API
   * [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
 *  [ ] Stabilize config options
