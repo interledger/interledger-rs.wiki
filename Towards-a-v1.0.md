@@ -7,6 +7,7 @@ Items that should be discussed whether we should do right now.
   - Relax our traits [#590](https://github.com/interledger-rs/interledger-rs/issues/590)
   - change some `pub` items to `pub(crate)`
   - HTTP APIs [#128](https://github.com/interledger-rs/interledger-rs/issues/128) [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
+  - gRPC version of APIs [#418](https://github.com/interledger-rs/interledger-rs/issues/418)
   - Decide whether to keep interledger_service::{IncomingService,OutgoingService} or switch to tower [#434](https://github.com/interledger-rs/interledger-rs/issues/434)
   - Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
   - Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
