@@ -14,6 +14,7 @@ Items that should be discussed whether we should do right now.
   - Improve error handlings [#317](https://github.com/interledger-rs/interledger-rs/issues/317) [#354](https://github.com/interledger-rs/interledger-rs/issues/354)
   - Horizontally scalable node [#297](https://github.com/interledger-rs/interledger-rs/issues/297)
   - Exchange rate problem [#256](https://github.com/interledger-rs/interledger-rs/issues/256) [#273](https://github.com/interledger-rs/interledger-rs/issues/273)
+  - Consider renaming settlement related variables [#120](https://github.com/interledger-rs/interledger-rs/issues/120)
   - Support OPay
   - Crash recovery [#176](https://github.com/interledger-rs/interledger-rs/issues/176)
   - Stabilize Protocols
