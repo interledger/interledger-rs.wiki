@@ -14,7 +14,7 @@ Items that should be discussed whether we should do right now.
   - Enforce minimum exchange rates
   - Improve error handlings [#317](https://github.com/interledger-rs/interledger-rs/issues/317) [#354](https://github.com/interledger-rs/interledger-rs/issues/354)
   - Stabilize Protocols
-    - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467)
+    - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467) [#315](https://github.com/interledger-rs/interledger-rs/issues/315)
     - BTP [#363](https://github.com/interledger-rs/interledger-rs/issues/363)
     - CCP [#322](https://github.com/interledger-rs/interledger-rs/issues/322)
 - Documents
