@@ -41,7 +41,7 @@ Known-issues, structure that might need to be refactored, etc:
   * [ ] Switch to futures 0.3 and async / await (#142, #85)
 * [ ] Stabilize protocol implementations
   * [ ] SPSP
-  * [ ] STREAM
+  * [ ] STREAM [#513](https://github.com/interledger-rs/interledger-rs/issues/513)
   * [ ] CCP
   * [ ] BTP
   * [ ] ILP
