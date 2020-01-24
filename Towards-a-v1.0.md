@@ -17,7 +17,7 @@ Known-issues, complicated structure, etc:
 * Do stocktaking of TODOs in the codebase
 
 ## Protocols
-*  Stabilize protocol implementations
+* Stabilize protocol implementations
   * SPSP
   * STREAM
   * CCP
