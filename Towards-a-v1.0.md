@@ -5,6 +5,9 @@ Items that should be discussed whether we should do right now.
 
 - per-argument docs
 - change some `pub` items to `pub(crate)`
+- HTTP APIs
+  - [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
+  - [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
 
 # Tasks
 The following should be items that we agree with.
@@ -12,9 +15,6 @@ The following should be items that we agree with.
 ## User-facing Matters
 API, configs, etc that the actual end-users would face to:
 * [ ] Stabilize HTTP API
-  * [ ] Check whether we have enough
-  * [ ] [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
-  * [ ] [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
 * [ ] Stabilize config options
 * [ ] Thorough testing to ensure no major bugs or performance issues
 * [ ] Stabilize log format and ensure we have enough
