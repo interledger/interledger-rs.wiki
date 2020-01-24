@@ -8,7 +8,10 @@ Items that should be discussed whether we should do right now.
 - HTTP APIs
   - [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
   - [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
-- Determine the methodology of providing docs (rust-doc, website, or both)
+- Decide the methodology of providing docs (rust-doc, website, or both)
+- Decide whether to keep interledger_service::{IncomingService,OutgoingService} or switch to tower (#434)
+- Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
+- Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
 
 # Tasks
 The following should be items that we have agreed with (What we'll do).
@@ -31,9 +34,6 @@ Known-issues, structure that might need to be refactored, etc:
 * [ ] Refactoring
   * [ ] Refactor the crate hierarchy
   * [ ] Switch to futures 0.3 and async / await (#142, #85)
-  * [ ] Decide whether to keep interledger_service::{IncomingService,OutgoingService} or switch to tower (#434)
-  * [ ] Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
-  * [ ] Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
 * [ ] Stabilize protocol implementations
   * [ ] SPSP
   * [ ] STREAM
