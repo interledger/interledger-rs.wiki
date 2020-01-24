@@ -26,7 +26,7 @@ Items that should be discussed whether we should do right now.
   - Decide the methodology of providing docs (rust-doc, website, or both)
   - Document balances and how to configure settlement parameters [#593](https://github.com/interledger-rs/interledger-rs/issues/593)
 - Tests
-  - Performance tests [#549](https://github.com/interledger-rs/interledger-rs/issues/549)
+  - Performance tests [#549](https://github.com/interledger-rs/interledger-rs/issues/549) [#87](https://github.com/interledger-rs/interledger-rs/issues/87)
 
 # Tasks
 The following should be items that we have agreed with (What we'll do).
