@@ -48,7 +48,7 @@ Known-issues, structure that might need to be refactored, etc:
   * [ ] SPSP
   * [ ] STREAM
   * [ ] CCP
-  * [ ] BTP
+  * [ ] BTP [#356](https://github.com/interledger-rs/interledger-rs/issues/356)
   * [ ] ILP
 * [ ] Do stocktaking of TODOs in the codebase
 
