@@ -14,6 +14,7 @@ Items that should be discussed whether we should do right now.
   - Enforce minimum exchange rates
   - Improve error handlings [#317](https://github.com/interledger-rs/interledger-rs/issues/317) [#354](https://github.com/interledger-rs/interledger-rs/issues/354)
   - Horizontally scalable node [#297](https://github.com/interledger-rs/interledger-rs/issues/297)
+  - Exchange rate problem [#256](https://github.com/interledger-rs/interledger-rs/issues/256) [#273](https://github.com/interledger-rs/interledger-rs/issues/273)
   - Stabilize Protocols
     - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467) [#315](https://github.com/interledger-rs/interledger-rs/issues/315)
     - BTP [#363](https://github.com/interledger-rs/interledger-rs/issues/363)
