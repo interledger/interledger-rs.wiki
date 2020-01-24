@@ -10,7 +10,10 @@ API, configs, etc that the actual end-users would operate with:
 *  More documentation (maybe #240 or #378)
 
 ## Codebase
+Known-issues, complicated structure, etc:
+
 * Refactoring
+  * `interledger-service`
 * Do stocktaking of TODOs in the codebase
 
 ## Protocols
