@@ -12,7 +12,7 @@ Items that should be discussed whether we should do right now.
   - Ideally, decouple services from a specific future executor (would require a standardized task::spawn, as described in this blog post)
   - Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
   - Improve error handlings [#317](https://github.com/interledger-rs/interledger-rs/issues/317) [#354](https://github.com/interledger-rs/interledger-rs/issues/354)
-  - Horizontally scalable node [#297](https://github.com/interledger-rs/interledger-rs/issues/297)
+  - Horizontally scalable node [#297](https://github.com/interledger-rs/interledger-rs/issues/297) [#40](https://github.com/interledger-rs/interledger-rs/issues/40)
   - Exchange rate problem [#256](https://github.com/interledger-rs/interledger-rs/issues/256) [#273](https://github.com/interledger-rs/interledger-rs/issues/273)
   - Consider renaming settlement related variables [#120](https://github.com/interledger-rs/interledger-rs/issues/120)
   - Support OPay
