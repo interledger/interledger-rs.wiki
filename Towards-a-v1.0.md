@@ -4,7 +4,7 @@ Originally from [#557](https://github.com/interledger-rs/interledger-rs/issues/5
 Items that should be discussed whether we should do right now.
 
 - Codebase
-  - Relax our traits #590
+  - Relax our traits [#590](https://github.com/interledger-rs/interledger-rs/issues/590)
   - change some `pub` items to `pub(crate)`
   - HTTP APIs
     - [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
