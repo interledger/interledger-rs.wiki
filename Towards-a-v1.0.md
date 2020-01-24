@@ -15,6 +15,8 @@ Items that should be discussed whether we should do right now.
   - per-argument docs
   - Decide the methodology of providing docs (rust-doc, website, or both)
   - Document balances and how to configure settlement parameters [#593](https://github.com/interledger-rs/interledger-rs/issues/593)
+  - Stabilize Protocols
+    - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467)
 - Tests
   - Performance tests [#549](https://github.com/interledger-rs/interledger-rs/issues/549)
 
@@ -41,7 +43,7 @@ Known-issues, structure that might need to be refactored, etc:
   * [ ] Switch to futures 0.3 and async / await (#142, #85)
 * [ ] Stabilize protocol implementations
   * [ ] SPSP
-  * [ ] STREAM [#513](https://github.com/interledger-rs/interledger-rs/issues/513)
+  * [ ] STREAM
   * [ ] CCP
   * [ ] BTP
   * [ ] ILP
