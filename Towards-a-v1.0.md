@@ -8,6 +8,7 @@ Items that should be discussed whether we should do right now.
 - HTTP APIs
   - [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
   - [#320](https://github.com/interledger-rs/interledger-rs/issues/320)
+- The methodology of providing docs (rust-doc, website, or both)
 
 # Tasks
 The following should be items that we have agreed with (What we'll do).
