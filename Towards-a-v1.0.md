@@ -14,7 +14,7 @@ API, configs, etc that the actual end-users would face to:
   * [ ] Document all the public items in the codebase
 
 ## Codebase
-Known-issues, complicated structure, etc:
+Known-issues, structure that might need to be refactored, etc:
 
 * [ ] Refactoring
   * [ ] Refactor the crate hierarchy
