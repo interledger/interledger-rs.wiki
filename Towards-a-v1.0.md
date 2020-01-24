@@ -23,7 +23,7 @@ Known-issues, complicated structure, etc:
   * [ ] STREAM
   * [ ] CCP
   * [ ] BTP
-  * other?
+  * [ ] ILP
 * [ ] Do stocktaking of TODOs in the codebase
 
 # Ordering
