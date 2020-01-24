@@ -1,6 +1,13 @@
 Originally from [#557](https://github.com/interledger-rs/interledger-rs/issues/557)
 
+# Potential Tasks
+Items that should be discussed whether we should do right now.
+
+- per-argument docs
+- change some `pub` items to `pub(crate)`
+
 # Tasks
+The following should be items that we agree with.
 
 ## User-facing Matters
 API, configs, etc that the actual end-users would face to:
