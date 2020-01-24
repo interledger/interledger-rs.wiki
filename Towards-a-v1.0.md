@@ -18,6 +18,7 @@ API, configs, etc that the actual end-users would face to:
 ## Codebase
 Known-issues, structure that might need to be refactored, etc:
 
+* [ ] API reviews for `pub` items
 * [ ] Refactoring
   * [ ] Refactor the crate hierarchy
   * [ ] Switch to futures 0.3 and async / await (#142, #85)
