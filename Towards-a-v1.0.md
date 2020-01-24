@@ -13,6 +13,7 @@ Items that should be discussed whether we should do right now.
   - Possibly rethink what to do with the grab bag that is interledger_service_util / where to put small services or how to combine them
   - Enforce minimum exchange rates
   - Improve error handlings [#317](https://github.com/interledger-rs/interledger-rs/issues/317) [#354](https://github.com/interledger-rs/interledger-rs/issues/354)
+  - Horizontally scalable node [#297](https://github.com/interledger-rs/interledger-rs/issues/297)
   - Stabilize Protocols
     - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467) [#315](https://github.com/interledger-rs/interledger-rs/issues/315)
     - BTP [#363](https://github.com/interledger-rs/interledger-rs/issues/363)
