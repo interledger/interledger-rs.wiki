@@ -3,7 +3,7 @@
 ## User-facing Matters
 API, configs, etc that the actual end-users would operate with:
 *  [ ] Stabilize HTTP API
-  * https://github.com/interledger-rs/interledger-rs/issues/128
+  * [#128](https://github.com/interledger-rs/interledger-rs/issues/128)
 *  [ ] Stabilize config options
 *  [ ] Thorough testing to ensure no major bugs or performance issues
 *  [ ] Stabilize log format and ensure we have enough
