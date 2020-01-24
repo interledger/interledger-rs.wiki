@@ -18,7 +18,7 @@ Items that should be discussed whether we should do right now.
   - Support OPay
   - Crash recovery [#176](https://github.com/interledger-rs/interledger-rs/issues/176)
   - Stabilize Protocols
-    - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467) [#315](https://github.com/interledger-rs/interledger-rs/issues/315) [#154](https://github.com/interledger-rs/interledger-rs/issues/154) [#68](https://github.com/interledger-rs/interledger-rs/issues/68) [#50](https://github.com/interledger-rs/interledger-rs/issues/50)
+    - Stream [#513](https://github.com/interledger-rs/interledger-rs/issues/513) [#467](https://github.com/interledger-rs/interledger-rs/issues/467) [#315](https://github.com/interledger-rs/interledger-rs/issues/315) [#154](https://github.com/interledger-rs/interledger-rs/issues/154) [#68](https://github.com/interledger-rs/interledger-rs/issues/68) [#50](https://github.com/interledger-rs/interledger-rs/issues/50) [#44](https://github.com/interledger-rs/interledger-rs/issues/44)
     - BTP [#363](https://github.com/interledger-rs/interledger-rs/issues/363)
     - CCP [#322](https://github.com/interledger-rs/interledger-rs/issues/322)
 - GUI
