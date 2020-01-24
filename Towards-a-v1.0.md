@@ -43,7 +43,7 @@ Known-issues, structure that might need to be refactored, etc:
 
 * [ ] API reviews for `pub` items
 * [ ] Refactoring
-  * [ ] Refactor the crate hierarchy
+  * [ ] Refactor the crate hierarchy [#325](https://github.com/interledger-rs/interledger-rs/issues/325)
   * [ ] Switch to futures 0.3 and async / await (#142, #85)
 * [ ] Stabilize protocol implementations
   * [ ] SPSP
