@@ -1,6 +1,6 @@
 Originally from [#557](https://github.com/interledger-rs/interledger-rs/issues/557)
 
-# Potential Tasks
+# Possible Tasks
 Items that should be discussed whether we should do right now.
 
 - per-argument docs
