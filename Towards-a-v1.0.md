@@ -3,6 +3,7 @@
 ## User-facing Matters
 API, configs, etc that the actual end-users would operate with:
 *  [ ] Stabilize HTTP API
+  * https://github.com/interledger-rs/interledger-rs/issues/128
 *  [ ] Stabilize config options
 *  [ ] Thorough testing to ensure no major bugs or performance issues
 *  [ ] Stabilize log format and ensure we have enough
@@ -13,6 +14,7 @@ API, configs, etc that the actual end-users would operate with:
 Known-issues, complicated structure, etc:
 
 * [ ] Refactoring
+  * [ ] Switch to futures 0.3 and async / await (#142, #85)
   * [ ] `interledger-service`
 * [ ] Do stocktaking of TODOs in the codebase
 
@@ -26,3 +28,5 @@ Known-issues, complicated structure, etc:
 
 # Ordering
 
+# Board
+https://github.com/interledger-rs/interledger-rs/projects/4
