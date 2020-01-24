@@ -26,7 +26,7 @@ The following should be items that we have agreed with (What we'll do).
 
 ## User-facing Matters
 API, configs, etc that the actual end-users would face to:
-* [ ] Stabilize HTTP API
+* [ ] Stabilize HTTP API [#364](https://github.com/interledger-rs/interledger-rs/issues/364)
 * [ ] Stabilize config options [#425](https://github.com/interledger-rs/interledger-rs/issues/425)
 * [ ] Thorough testing to ensure no major bugs or performance issues
 * [ ] Stabilize log format and ensure we have enough [#522](https://github.com/interledger-rs/interledger-rs/issues/522)
